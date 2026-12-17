@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Hazel Catacomb",
+    "slug": "hazel-catacomb",
+    "genre": "maze",
+    "seed": 139555587,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "chasers",
+        "name": "Chasers",
+        "desc": "Ghosts that head straight for you"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "cruise",
+        "name": "Cruise Control",
+        "desc": "Keeps heading the same way and turns when the path opens"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "power_pellets",
+        "name": "Power Pellets",
+        "desc": "Big pellets let you eat the ghosts",
+        "extra": {
+          "controls": "Arrow keys or W A S D to steer. Your hero keeps moving until it hits a wall.",
+          "intro": "Eat the big corner pellets to frighten the ghosts, then eat them for points."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "blueprint",
+        "name": "Blueprint",
+        "desc": "Thin technical line drawing",
+        "extra": {
+          "font": "\"Avenir Next\", Futura, \"Segoe UI\", sans-serif",
+          "frame": "dashed",
+          "radius": "4px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "amber_crt",
+        "name": "Amber CRT",
+        "desc": "Warm amber on near black, buzzing square-wave sound",
+        "extra": {
+          "accent": "#FFB000",
+          "bg": "#1A1200",
+          "danger": "#FF5A36",
+          "root": "110.0",
+          "scale": "0, 3, 5, 7, 10",
+          "tempo": "112",
+          "text": "#FFE8B0",
+          "wave": "Square"
+        }
+      }
+    },
+    "params": {
+      "hazards": 3,
+      "height": 11,
+      "hue_shift": -17,
+      "targets": 8,
+      "tick_ms": 116,
+      "tone_shift": 1,
+      "turn_limit": 856,
+      "width": 18
+    },
+    "description": "Hazel Catacomb is a maze chase with Cruise Control movement, Chasers as hazards and Power Pellets rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "4cfb4e27f61002f138cee45af761e8d47e09a49b427e6820ad3c38248f799f95",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
